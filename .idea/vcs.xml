@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/bot" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/chatbot-rag" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ecom-ii-bdcc-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ecom-ii-bdcc-app/config-repo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ecom-web-app" vcs="Git" />
+  </component>
+</project>
